@@ -1,0 +1,16 @@
+{
+    "server": {
+        "workers": 4
+    },
+    "database": {
+        "host": "staging-db.internal",
+        "name": "app_staging",
+        "pool_size": 20
+    },
+    "logging": {
+        "level": "WARNING"
+    },
+    "features": {
+        "dark_mode": true
+    }
+}
